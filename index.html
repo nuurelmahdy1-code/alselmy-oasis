@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlSelmy Oasis</title>
+<meta name="claude:search" content="Bilingual Arabic and English website for AlSelmy Oasis, a Bedouin-style desert and mountain retreat with a restaurant, tents and activities. Dark brown, tan and khaki palette with woven kilim pattern bands, desert photography and a menu with section tabs. A booking form prepares a WhatsApp message. Similar to a boutique desert camp or eco-lodge home page.">
+<meta name="description" content="واحة السلمي — تجربة بدوية أصيلة بين الجبال: مطعم، خيام، وأنشطة. AlSelmy Oasis — an authentic Bedouin experience in the mountains.">
+<link rel="icon" href="img/head.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&family=Marcellus&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--br:#231B14;--tan:#7A6A58;--kh:#CABA9F;--pa:#F4EEE8;
+--bg:light-dark(#F4EEE8,#1a140f);--ink:light-dark(#231B14,#efe6da);--soft:light-dark(#6a5b4b,#bfae96);
+--card:light-dark(#fffaf4,#2a2119);--line:light-dark(#dccfbd,#3d3227);
+--kilim:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='28'%3E%3Crect width='64' height='28' fill='%23e9dfd2'/%3E%3Cpath d='M0 2h64M0 26h64' stroke='%23231B14' stroke-width='2'/%3E%3Cpath d='M20 6l10 8-10 8-10-8z' fill='%23231B14'/%3E%3Cpath d='M20 10l5 4-5 4-5-4z' fill='%23e9dfd2'/%3E%3Cpath d='M20 12.5l2 1.5-2 1.5-2-1.5z' fill='%237A6A58'/%3E%3Cpath d='M44 10l8 8M52 10l-8 8' stroke='%23231B14' stroke-width='2.5'/%3E%3C/svg%3E")}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+:lang(en) body,body:lang(en){font:16px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Amiri,serif;font-weight:700;line-height:1.25;margin:0 0 .4em}
+:lang(en) h1,:lang(en) h2,:lang(en) h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1}
+h1{font-size:clamp(36px,5.4vw,60px)}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:21px}
+a{color:inherit}img{max-width:100%;height:auto;display:block}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kilim{height:28px;background:var(--kilim) repeat-x center/auto 28px}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:36em}
+.soft{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font:inherit;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.kh{background:var(--kh);color:var(--br)}.btn.kh:hover{background:#ddd0b8}
+.btn.line{border-color:#ffffff99;color:#fff}.btn.dark{background:var(--br);color:var(--pa)}
+:focus-visible{outline:3px solid var(--kh);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:9;background:var(--br);color:var(--pa)}
+nav{display:flex;align-items:center;gap:clamp(10px,2vw,24px);max-width:1240px;margin:0 auto;padding:8px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto;font:700 22px Amiri,serif}
+.brand img{width:44px;height:auto}
+nav .links{display:flex;gap:clamp(12px,2vw,24px);flex-wrap:wrap}
+nav .links a{text-decoration:none;padding:10px 0;color:#e6dbcb}nav .links a:hover{color:#fff}
+#lang{min-width:48px;min-height:44px;border-radius:999px;border:2px solid #ffffff44;background:none;color:var(--pa);font:600 15px Figtree,Tajawal,sans-serif;cursor:pointer}
+nav .btn{min-height:44px;padding:0 18px}
+@media(max-width:760px){nav .links{order:3;width:100%;justify-content:space-between;font-size:15px}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:#231B14 url(img/hero.webp) center/cover;min-height:min(88vh,760px);display:grid;align-items:end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#231b1440 0%,#231b1499 45%,#231B14f2 100%)}
+.hero .wrap{position:relative;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero .logo{width:clamp(130px,17vw,220px);filter:drop-shadow(0 8px 24px #0008)}
+.hero p{color:#eee3d3}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+@media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .logo{width:130px}}
+
+/* story */
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center}
+.story img{width:100%;max-width:520px;margin-inline:auto}
+.verse{font:700 clamp(26px,3.2vw,38px)/1.5 Amiri,serif;margin:0 0 .3em}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.pillars a{display:block;text-decoration:none;padding:18px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.pillars b{display:block;font:700 22px Amiri,serif}:lang(en) .pillars b{font:400 21px Marcellus,serif}
+.pillars span{color:var(--soft);font-size:15px}
+@media(max-width:800px){.story .wrap{grid-template-columns:minmax(0,1fr)}.story img{max-width:260px}}
+@media(max-width:520px){.pillars{grid-template-columns:minmax(0,1fr)}}
+
+/* experiences */
+.exp{background:var(--br);color:var(--pa)}
+.exp .soft{color:#bfae96}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
+.card{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:#3a2e24}
+.card img{width:100%;height:100%;object-fit:cover}
+.card figcaption{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;background:linear-gradient(transparent,#231B14ee);font:700 20px Amiri,serif;color:#fff}
+:lang(en) .card figcaption{font:400 19px Marcellus,serif}
+figure{margin:0}
+
+/* restaurant */
+.rest .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.duo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px}
+.duo img{border-radius:18px;width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.duo img:first-child{aspect-ratio:auto}
+@media(max-width:800px){.rest .top{grid-template-columns:minmax(0,1fr)}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:36px 0 12px}
+.tabs button{min-height:44px;padding:0 20px;border-radius:999px;border:2px solid var(--line);background:none;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--br);border-color:var(--br);color:var(--pa)}
+:root[data-theme=dark] .tabs button[aria-selected=true]{background:var(--kh);border-color:var(--kh);color:var(--br)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tabs button[aria-selected=true]{background:var(--kh);border-color:var(--kh);color:var(--br)}}
+.menu{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:0 48px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.item h3{margin:0;font-size:21px}:lang(en) .item h3{font-size:19px}
+.item .p{font-weight:700;color:var(--tan);white-space:nowrap}
+.item p{grid-column:1/-1;margin:0;color:var(--soft);font-size:15px}
+.note{margin-top:18px;padding:14px 18px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--soft);font-size:15px}
+
+/* stay */
+.stay{background:var(--kh);color:var(--br)}
+.stay .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.stay .big{border-radius:20px;width:100%}
+.stay .sm{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.stay .sm img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
+.stay p{color:#3d3227}
+@media(max-width:800px){.stay .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* visit */
+.visit{position:relative;color:#fff;background:#231B14 url(img/overlook.webp) center/cover}
+.visit::before{content:"";position:absolute;inset:0;background:#231B14d9}
+.visit .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+@media(max-width:860px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 20px;margin:24px 0 0}
+dt{color:var(--kh);font-weight:700}dd{margin:0;color:#eee3d3}
+dd.tbd{color:#a8987f;font-style:italic}
+form{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(20px,3vw,34px);display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+form h3{grid-column:1/-1;font-size:28px;margin:0}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+textarea{min-height:84px;resize:vertical}
+form .btn{grid-column:1/-1}
+#done{grid-column:1/-1;margin:0;padding:14px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:none}
+#done a{font-weight:700}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--br);color:#d9ccb8;text-align:center}
+footer img{width:100px;margin:0 auto 14px}
+footer .verse{color:var(--pa);font-size:clamp(22px,2.6vw,30px)}
+footer .social{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+footer small{display:block;margin-top:18px;color:#a8987f;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a class="brand" href="#top"><img src="img/head.png" alt=""><span data-en="AlSelmy Oasis">واحة السلمي</span></a>
+    <div class="links">
+      <a href="#story" data-en="Our story">حكايتنا</a>
+      <a href="#experiences" data-en="Experiences">التجارب</a>
+      <a href="#restaurant" data-en="Restaurant">المطعم</a>
+      <a href="#stay" data-en="Stay">الإقامة</a>
+    </div>
+    <button id="lang" type="button" aria-label="Switch language">EN</button>
+    <a class="btn kh" href="#book" data-en="Book">احجز</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero band">
+  <div class="wrap">
+    <img class="logo" src="img/logo-light.png" alt="واحة السلمي AlSelmy Oasis" width="420" height="500">
+    <div>
+      <h1 data-en="Where authenticity has a soul and roots have a story">حيث للأصالة روح وللجذور حكاية</h1>
+      <p class="lead" data-en="In the heart of nature, embraced by the mountains and the stillness of the desert, AlSelmy Oasis offers a different experience — far from the noise of the city, in a world where the land keeps its spirit and hospitality keeps its roots.">في قلب الطبيعة وبين أحضان الجبال وسكون الصحراء، تأتي واحة السلمي لتقدم تجربة مختلفة تأخذك بعيدًا عن صخب المدينة وضجيج الحياة اليومية، إلى عالم تحتفظ فيه الأرض بروحها والضيافة بأصالتها.</p>
+      <div class="cta">
+        <a class="btn kh" href="#book" data-en="Book your visit">احجز زيارتك</a>
+        <a class="btn line" href="#restaurant" data-en="See the menu">قائمة الطعام</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="kilim" aria-hidden="true"></div>
+
+<section class="band story" id="story">
+  <div class="wrap">
+    <div>
+      <p class="verse">أرضنا لها حكاية، وأهلها عنوان الكرم والطيب</p>
+      <h2 data-en="A different experience, far from the noise of the city">تجربة مختلفة بعيد عن صخب المدينة</h2>
+      <p class="lead soft" data-en="A beautiful land embraced by mountains, where generosity and honour live. Stone houses, Bedouin tents, bread from the fire and tea poured the old way: everything here is made to slow you down.">يا زين دار في حضن الجبال، فيها الكرم وطيب الرجال. بيوت من الحجر، وخيام بدوية، وعيش من على النار، وشاي يُصب على الأصول — كل شيء هنا ليعيدك إلى الهدوء.</p>
+      <div class="pillars">
+        <a href="#restaurant"><b data-en="Restaurant">المطعم</b><span data-en="Bedouin cooking over fire">أكل بدوي على الحطب</span></a>
+        <a href="#stay"><b data-en="Tents & stay">الخيام والإقامة</b><span data-en="Nights under the stars">ليالٍ تحت النجوم</span></a>
+        <a href="#experiences"><b data-en="Experiences">التجارب</b><span data-en="Camels, music, stargazing">جمال، موسيقى، ونجوم</span></a>
+      </div>
+    </div>
+    <img src="img/bedouin.webp" alt="" width="577" height="640" loading="lazy">
+  </div>
+</section>
+
+<section class="band exp" id="experiences">
+  <div class="wrap">
+    <h2 data-en="Experiences at the oasis">تجارب الواحة</h2>
+    <p class="lead soft" data-en="Days in the desert and nights by the fire — live the Bedouin life the way it was meant to be.">نهار في الصحراء وليل حول النار — عِش الحياة البدوية كما يجب أن تُعاش.</p>
+    <div class="grid" id="exp"></div>
+  </div>
+</section>
+<div class="kilim" aria-hidden="true"></div>
+
+<section class="band rest" id="restaurant">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h2 data-en="The restaurant: Bedouin taste, the way it should be">المطعم: طعم بدوي على أصوله</h2>
+        <p class="lead soft" data-en="Bread baked on the saj in front of you, meat slow-cooked and grilled over charcoal, Bedouin tea and coffee poured by the fire. Generous plates made to share.">عيش يُخبز على الصاج أمامك، ولحم مطهو ببطء ومشوي على الفحم، وشاي وقهوة بدوية تُصب حول النار. أطباق كريمة تُقدَّم لتتشاركها مع من تحب.</p>
+      </div>
+      <div class="duo">
+        <img src="img/serving.webp" alt="" loading="lazy">
+        <img src="img/coffee.webp" alt="" loading="lazy">
+      </div>
+    </div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="menu" id="list"></div>
+    <p class="note" data-en="Menu preview — the full menu and prices are coming soon.">معاينة للقائمة — القائمة الكاملة والأسعار قريبًا.</p>
+  </div>
+</section>
+
+<section class="band stay" id="stay">
+  <div class="wrap">
+    <img class="big" src="img/tent.webp" alt="" loading="lazy">
+    <div>
+      <h2 data-en="Tents & stay">الخيام والإقامة</h2>
+      <p class="lead" data-en="Bedouin tents dressed in woven kilims, low majlis seating, lanterns and an open fire. Stay the night and wake up to the mountains.">خيام بدوية مفروشة بالسجاد المنسوج، وجلسات عربية، وفوانيس، ونار مشتعلة. اقضِ ليلتك واستيقظ على منظر الجبال.</p>
+      <div class="sm">
+        <img src="img/lantern.webp" alt="" loading="lazy">
+        <img src="img/tray.webp" alt="" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band visit" id="visit">
+  <div class="wrap">
+    <div>
+      <h2 data-en="Visit us">زورونا</h2>
+      <p class="lead" style="color:#eee3d3" data-en="Book a table, a tent or a desert evening. We will confirm with you on WhatsApp.">احجز طاولة أو خيمة أو سهرة صحراوية، وسنؤكد معك الحجز عبر واتساب.</p>
+      <dl id="contact"></dl>
+    </div>
+    <form id="book" novalidate>
+      <h3 data-en="Book your visit">احجز زيارتك</h3>
+      <label><span data-en="Name">الاسم</span><input id="f-name" autocomplete="name" required></label>
+      <label><span data-en="Phone">رقم الهاتف</span><input id="f-phone" type="tel" autocomplete="tel" dir="ltr" required></label>
+      <label class="full"><span data-en="Booking type">نوع الحجز</span>
+        <select id="f-type">
+          <option value="table" data-en="Restaurant table">طاولة في المطعم</option>
+          <option value="tent" data-en="Tent stay">إقامة في خيمة</option>
+          <option value="evening" data-en="Desert evening & activities">سهرة صحراوية وأنشطة</option>
+        </select></label>
+      <label><span data-en="Date">التاريخ</span><input id="f-date" type="date" required></label>
+      <label><span data-en="Guests">عدد الأفراد</span><input id="f-guests" type="number" min="1" max="60" value="2" inputmode="numeric"></label>
+      <label class="full"><span data-en="Notes">ملاحظات</span><textarea id="f-notes"></textarea></label>
+      <button class="btn dark" type="submit" data-en="Send booking request">أرسل طلب الحجز</button>
+      <p id="done" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <img src="img/logo-light.png" alt="واحة السلمي AlSelmy Oasis" width="420" height="500">
+  <p class="verse">هنا العز وهنا الجود، هنا الأصالة ما لها حدود</p>
+  <p data-en="Where honour lives, generosity flourishes, and heritage knows no bounds.">هنا لنا أصل وجذور، وفي ديارنا القلب مسرور</p>
+  <div class="social" id="social"></div>
+  <small>© <span id="yr"></span> <span data-en="AlSelmy Oasis">واحة السلمي</span></small>
+</footer>
+
+<script src="content.js"></script>
+<script>
+{
+const S = window.SITE || {}, M = window.MENU || [];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let lang = 'ar';
+try { lang = localStorage.getItem('alselmy-lang') || 'ar'; } catch (e) {}
+const L = (ar, en) => lang === 'ar' ? ar : en;
+
+const exp = [
+  ['bread','صناعة العيش البدوي','Bedouin bread making'],
+  ['camel','ركوب الجمال','Camel riding'],
+  ['music','موسيقى بدوية','Bedouin music'],
+  ['stars','مراقبة النجوم','Stargazing'],
+  ['grill','شواء في الهواء الطلق','Outdoor grilling'],
+  ['spinning','الغزل البدوي','Bedouin spinning'],
+  ['laser','عرض الليزر على الجبال','Laser show on the mountains'],
+  ['falcon','الصقور وحظيرة الحيوانات','Falcons & animal enclosure']
+];
+
+let tab = 0;
+function renderMenu() {
+  const tabs = document.getElementById('tabs');
+  tabs.innerHTML = M.map((s, i) => `<button role="tab" type="button" aria-selected="${i === tab}" data-i="${i}">${esc(L(s.ar, s.en))}</button>`).join('');
+  const sec = M[tab] || { items: [] };
+  const cur = L(S.currency?.ar || 'ج.م', S.currency?.en || 'EGP');
+  document.getElementById('list').innerHTML = sec.items.map(it => {
+    const d = L(it.dAr, it.dEn);
+    const p = it.price == null || it.price === '' ? L('قريبًا', 'Soon') : `${esc(it.price)} ${esc(cur)}`;
+    return `<div class="item"><h3>${esc(L(it.ar, it.en))}</h3><span class="p">${p}</span>${d ? `<p>${esc(d)}</p>` : ''}</div>`;
+  }).join('');
+}
+
+function renderContact() {
+  const tbd = L('يُضاف قريبًا', 'Coming soon');
+  const row = (k, v, href) => `<dt>${k}</dt>` + (v ? `<dd>${href ? `<a href="${esc(href)}">${esc(v)}</a>` : esc(v)}</dd>` : `<dd class="tbd">${tbd}</dd>`);
+  const wa = S.whatsapp ? '+' + S.whatsapp : '';
+  document.getElementById('contact').innerHTML =
+    row(L('العنوان', 'Address'), L(S.address?.ar, S.address?.en), S.mapLink) +
+    row(L('مواعيد العمل', 'Opening hours'), L(S.hours?.ar, S.hours?.en)) +
+    row(L('الهاتف', 'Phone'), S.phone) +
+    row(L('واتساب', 'WhatsApp'), wa, S.whatsapp ? 'https://wa.me/' + S.whatsapp : '') +
+    row(L('البريد', 'Email'), S.email);
+  document.getElementById('social').innerHTML = [['Instagram', S.instagram], ['Facebook', S.facebook], ['TikTok', S.tiktok]]
+    .filter(x => x[1]).map(([n, u]) => `<a href="${esc(u)}">${n}</a>`).join('');
+}
+
+function applyLang() {
+  const html = document.documentElement;
+  html.lang = lang; html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-en]').forEach(el => {
+    if (el.dataset.ar == null) el.dataset.ar = el.textContent;
+    el.textContent = lang === 'ar' ? el.dataset.ar : el.dataset.en;
+  });
+  document.getElementById('lang').textContent = lang === 'ar' ? 'EN' : 'ع';
+  document.getElementById('exp').innerHTML = exp.map(([img, ar, en]) =>
+    `<figure class="card"><img src="img/${img}.webp" alt="" loading="lazy"><figcaption>${L(ar, en)}</figcaption></figure>`).join('');
+  renderMenu(); renderContact();
+}
+
+document.getElementById('lang').addEventListener('click', () => {
+  lang = lang === 'ar' ? 'en' : 'ar';
+  try { localStorage.setItem('alselmy-lang', lang); } catch (e) {}
+  applyLang();
+});
+document.getElementById('tabs').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  tab = +b.dataset.i; renderMenu();
+});
+addEventListener('claude:export', e => e.detail.setRows('#list', M.flatMap(s => s.items.map(it => ({
+  Section: s.en + ' / ' + s.ar, Dish: it.en + ' / ' + it.ar, Description: [it.dEn, it.dAr].filter(Boolean).join(' / '), Price: it.price ?? 'soon'
+})))));
+
+const d = new Date(), pad = n => String(n).padStart(2, '0');
+const iso = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const fd = document.getElementById('f-date'); fd.min = iso; if (!fd.value) fd.value = iso;
+document.getElementById('yr').textContent = d.getFullYear();
+
+document.getElementById('book').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const done = document.getElementById('done'); done.style.display = 'block';
+  if (!v('f-name') || !v('f-phone')) { done.textContent = L('من فضلك اكتب الاسم ورقم الهاتف.', 'Please add your name and phone number.'); return; }
+  const type = document.getElementById('f-type'); const typeText = type.options[type.selectedIndex].textContent;
+  const msg = L(
+    `طلب حجز — واحة السلمي\nالاسم: ${v('f-name')}\nالهاتف: ${v('f-phone')}\nالنوع: ${typeText}\nالتاريخ: ${v('f-date')}\nعدد الأفراد: ${v('f-guests')}\nملاحظات: ${v('f-notes')}`,
+    `Booking request — AlSelmy Oasis\nName: ${v('f-name')}\nPhone: ${v('f-phone')}\nType: ${typeText}\nDate: ${v('f-date')}\nGuests: ${v('f-guests')}\nNotes: ${v('f-notes')}`);
+  if (S.whatsapp) {
+    const url = 'https://wa.me/' + S.whatsapp + '?text=' + encodeURIComponent(msg);
+    done.innerHTML = esc(L('طلبك جاهز. اضغط لإرساله عبر واتساب:', 'Your request is ready. Tap to send it on WhatsApp:')) + ` <a href="${esc(url)}" target="_blank" rel="noopener">${esc(L('إرسال عبر واتساب', 'Send on WhatsApp'))}</a>`;
+  } else {
+    done.textContent = L('شكرًا! الحجز عبر واتساب سيتفعّل قريبًا — هذا نموذج تجريبي ولم يتم إرسال الطلب.', 'Thank you! WhatsApp booking will be switched on soon — this is a preview and the request was not sent.');
+  }
+});
+
+applyLang();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
