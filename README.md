@@ -17,3 +17,13 @@ To edit on GitHub: open `content.js`, click the pencil icon, make your change an
 - `index.html` — the page itself (design and layout)
 - `content.js` — menu and contact details
 - `img/` — photos and logo
+
+## SEO
+
+- `index.html` has the page title, description, link-preview tags for WhatsApp/Facebook/X (image: `img/share.jpg`) and a canonical address.
+- Google business data (schema.org "Restaurant") is built automatically from `content.js`: as soon as you fill in the phone, address, hours, social links, menu prices or photos, Google sees them too.
+- `sitemap.xml` and `robots.txt` tell search engines what to index.
+
+**When you connect your own domain**, replace `https://nuurelmahdy1-code.github.io/alselmy-oasis/` with your new address (for example `https://yourdomain.com/`) in three files: `index.html` (the SEO block near the top), `sitemap.xml` and `robots.txt`.
+
+**Google Search Console:** add the site at https://search.google.com/search-console, verify it (the "HTML tag" method gives you a `<meta>` line to paste into the `<head>` of `index.html`), then submit `sitemap.xml` under **Sitemaps**.

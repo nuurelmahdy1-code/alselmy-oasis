@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nuurelmahdy1-code.github.io/alselmy-oasis/sitemap.xml

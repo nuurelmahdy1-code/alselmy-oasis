@@ -3,9 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AlSelmy Oasis</title>
+<title>واحة السلمي | AlSelmy Oasis — تجربة بدوية: مطعم، خيام وأنشطة</title>
 <meta name="claude:search" content="Bilingual Arabic and English website for AlSelmy Oasis, a Bedouin-style desert and mountain retreat with a restaurant, tents and activities. Dark brown, tan and khaki palette with woven kilim pattern bands, desert photography and a menu with section tabs. A booking form prepares a WhatsApp message. Similar to a boutique desert camp or eco-lodge home page.">
 <meta name="description" content="واحة السلمي — تجربة بدوية أصيلة بين الجبال: مطعم، خيام، وأنشطة. AlSelmy Oasis — an authentic Bedouin experience in the mountains.">
+<!-- SEO: when you connect your own domain, replace https://nuurelmahdy1-code.github.io/alselmy-oasis/ below (and in sitemap.xml and robots.txt) with your new address -->
+<link rel="canonical" href="https://nuurelmahdy1-code.github.io/alselmy-oasis/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="واحة السلمي · AlSelmy Oasis">
+<meta property="og:title" content="واحة السلمي | AlSelmy Oasis">
+<meta property="og:description" content="واحة السلمي — تجربة بدوية أصيلة بين الجبال: مطعم، خيام، وأنشطة. AlSelmy Oasis — an authentic Bedouin experience in the mountains.">
+<meta property="og:url" content="https://nuurelmahdy1-code.github.io/alselmy-oasis/">
+<meta property="og:image" content="https://nuurelmahdy1-code.github.io/alselmy-oasis/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="واحة السلمي AlSelmy Oasis">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="واحة السلمي | AlSelmy Oasis">
+<meta name="twitter:description" content="واحة السلمي — تجربة بدوية أصيلة بين الجبال: مطعم، خيام، وأنشطة. AlSelmy Oasis — an authentic Bedouin experience in the mountains.">
+<meta name="twitter:image" content="https://nuurelmahdy1-code.github.io/alselmy-oasis/img/share.jpg">
+<meta name="theme-color" content="#231B14">
+<link rel="apple-touch-icon" href="img/head.png">
 <link rel="icon" href="img/head.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&family=Marcellus&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
@@ -279,6 +299,37 @@ footer small{display:block;margin-top:18px;color:#a8987f;font-size:14px}
 </footer>
 
 <script src="content.js"></script>
+<script>
+// Google business data (schema.org), built from content.js so it stays in sync with the contact details and menu.
+{
+  const S = window.SITE || {}, M = window.MENU || [], base = document.querySelector('link[rel=canonical]').href;
+  const cur = S.currency?.en === 'EGP' ? 'EGP' : (S.currency?.en || 'EGP');
+  const data = {
+    '@context': 'https://schema.org', '@type': 'Restaurant',
+    name: 'واحة السلمي', alternateName: 'AlSelmy Oasis', url: base,
+    description: document.querySelector('meta[name=description]').content,
+    image: base + 'img/share.jpg', logo: base + 'img/logo-light.png',
+    servesCuisine: ['Bedouin', 'Egyptian', 'Grill'],
+    hasMenu: { '@type': 'Menu', hasMenuSection: M.map(sec => ({
+      '@type': 'MenuSection', name: sec.en,
+      hasMenuItem: sec.items.map(it => Object.assign(
+        { '@type': 'MenuItem', name: it.en, description: it.dEn || undefined },
+        it.img ? { image: base + 'img/menu/' + it.img } : {},
+        it.price != null && it.price !== '' ? { offers: { '@type': 'Offer', price: String(it.price), priceCurrency: cur } } : {}))
+    })) }
+  };
+  if (S.phone) data.telephone = S.phone;
+  if (S.email) data.email = S.email;
+  if (S.address?.en || S.address?.ar) data.address = { '@type': 'PostalAddress', streetAddress: S.address.en || S.address.ar, addressCountry: 'EG' };
+  if (S.mapLink) data.hasMap = S.mapLink;
+  if (S.hours?.en) data.openingHours = S.hours.en;
+  const social = [S.instagram, S.facebook, S.tiktok].filter(Boolean);
+  if (social.length) data.sameAs = social;
+  const el = document.createElement('script');
+  el.type = 'application/ld+json'; el.textContent = JSON.stringify(data);
+  document.head.appendChild(el);
+}
+</script>
 <script>
 {
 const S = window.SITE || {}, M = window.MENU || [];
