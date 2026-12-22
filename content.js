@@ -50,6 +50,7 @@ window.MENU = [
     { ar: "أم علي", en: "Om Ali", dAr: "", dEn: "", price: null, img: "" },
     { ar: "تمر بالطحينة", en: "Dates with tahini", dAr: "", dEn: "", price: null, img: "" },
     { ar: "شاي بدوي بالنعناع", en: "Bedouin tea with fresh mint", dAr: "على الحطب", dEn: "Brewed over the fire", price: null, img: "" },
-    { ar: "قهوة بدوية", en: "Traditional Bedouin coffee", dAr: "بالهيل", dEn: "With cardamom", price: null, img: "" }
+    { ar: "قهوة بدوية", en: "Traditional Bedouin coffee", dAr: "بالهيل", dEn: "With cardamom", price: null, img: "" },
+    { ar: "قهوة تركي", en: "Turkish coffee", dAr: "", dEn: "", price: null, img: "turkish-coffee.webp" }
   ]}
 ];
