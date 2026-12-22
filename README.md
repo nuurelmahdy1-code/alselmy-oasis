@@ -8,6 +8,7 @@ Everything you are likely to change lives in **`content.js`**:
 
 - **Contact details** (`window.SITE`): WhatsApp number, phone, email, address, Google Maps link, opening hours and social media links. Leave a value as `""` and the site shows "coming soon".
 - **Menu** (`window.MENU`): one block per section, each item in Arabic and English. Put a number in `price` (for example `price: 180`) when it is ready; `price: null` shows "soon".
+- **Menu photos:** upload the photo to the `img/menu/` folder (on GitHub: open the folder, **Add file → Upload files**), then write its file name in the item's `img` field in `content.js`, for example `img: "feteer.webp"`. Leave `img: ""` for no photo. Square photos around 400 × 400 pixels work best.
 
 To edit on GitHub: open `content.js`, click the pencil icon, make your change and click **Commit changes**. The live site updates within a minute or two.
 

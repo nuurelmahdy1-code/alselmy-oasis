@@ -97,6 +97,9 @@ figure{margin:0}
 .item h3{margin:0;font-size:21px}:lang(en) .item h3{font-size:19px}
 .item .p{font-weight:700;color:var(--tan);white-space:nowrap}
 .item p{grid-column:1/-1;margin:0;color:var(--soft);font-size:15px}
+.item.has-img{grid-template-columns:88px minmax(0,1fr) auto}
+.item img{grid-row:1/span 2;width:88px;height:88px;object-fit:cover;border-radius:12px;align-self:start;background:var(--card)}
+.item.has-img p{grid-column:2/-1}
 .note{margin-top:18px;padding:14px 18px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--soft);font-size:15px}
 
 /* stay */
@@ -304,7 +307,8 @@ function renderMenu() {
   document.getElementById('list').innerHTML = sec.items.map(it => {
     const d = L(it.dAr, it.dEn);
     const p = it.price == null || it.price === '' ? L('قريبًا', 'Soon') : `${esc(it.price)} ${esc(cur)}`;
-    return `<div class="item"><h3>${esc(L(it.ar, it.en))}</h3><span class="p">${p}</span>${d ? `<p>${esc(d)}</p>` : ''}</div>`;
+    const im = it.img ? `<img src="img/menu/${esc(it.img)}" alt="${esc(L(it.ar, it.en))}" loading="lazy" width="88" height="88" onerror="this.parentNode.classList.remove('has-img');this.remove()">` : '';
+    return `<div class="item${im ? ' has-img' : ''}">${im}<h3>${esc(L(it.ar, it.en))}</h3><span class="p">${p}</span>${d ? `<p>${esc(d)}</p>` : ''}</div>`;
   }).join('');
 }
 
